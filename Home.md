@@ -1,7 +1,7 @@
 # This is first page on wiki
 
 Welcome to the git-test wiki!
-
+![include](img/include.png)
 **Bold**
 
 _Italic_
