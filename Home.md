@@ -1,6 +1,7 @@
 # This is first page on wiki
 
 Welcome to the git-test wiki!
+![commonlib](img/commonlib.png)
 ![include](img/include.png)
 **Bold**
 
